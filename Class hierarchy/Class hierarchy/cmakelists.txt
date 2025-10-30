@@ -1,0 +1,3 @@
+cmake_minimum_required(VERSION 3.22.0)
+project(ClassHierarchy)
+add_executable(Hierarchy exceptions.h exceptions.cpp Figure.h Quadrangle.h Quadrangle.cpp Triangle.h Triangle.cpp main.cpp)
